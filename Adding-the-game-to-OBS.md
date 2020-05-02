@@ -6,7 +6,7 @@ The answer is: **YES**, because it's most likely that you'll find something you 
 ***
 
 
-But first, I want to talk about something super important. **The game source**. Yeah, the most important thing is the first thing you should setup. But this will depend on 2 cases:
+Now, I want to talk about something super important. **The game source**. Yeah, the most important thing is the first thing you should setup. But this will depend on 2 cases:
 
 ## Streaming the game from the stream PC
 
