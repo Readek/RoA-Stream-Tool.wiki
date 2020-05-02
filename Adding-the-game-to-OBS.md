@@ -29,7 +29,7 @@ This is the default option for like 99% of tournaments, since you are going to u
   * You just need to plug the monitor, no messing with the PC itself.
   * Everyone has experience with capture cards so it's easy to troubleshoot.
 * Disadvantages
-  * On a properly configured configured PC, the stream will see **screen fractures** due to having vsync disabled.
+  * On a properly configured game PC, the stream will see **screen fractures** due to having vsync disabled.
   * Audio could be bad quality depending on the capture card
   * Colors may be more or less saturated than they should.
   * Captures the whole monitor, if the game for any reason alt-tabs or crashes, it will look horrible on stream.
