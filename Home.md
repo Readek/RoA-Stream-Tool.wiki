@@ -1,4 +1,4 @@
-Welcome to the RoA-Stream-Control wiki! Use the sidebar to learn about what you need.
+Welcome to the RoA-Stream-Control wiki! **Use the sidebar to learn about what you need**.
 
 Need some extra help with something? You can contact me on [Twitter](https://twitter.com/Readeku) or on Discord (Readek#5869).
 
