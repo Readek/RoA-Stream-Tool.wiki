@@ -20,7 +20,7 @@ It also will help if you set the game source to Fit to screen (Ctrl+F with the s
 
 ## Streaming the game from a different PC
 
-On a local event, it's basically impossible to play the game in the stream computer, so we need to grab the game with something. And you may think: "Yeah, I'll just grab my capture card-" WAIT, this is not a console game, we have the benefits of PC here! So let's first consider our options:
+On a local event, it's basically impossible to play the game in the stream computer, so we need to grab the game with something. And you may think: "Yeah, I'll just grab my capture card-" WAIT, this is not a console game, we have the benefits of PC here! So let's consider our options:
 
 ### Capture the game with a Capture card
 This is the default option for like 99% of tournaments, since you are going to use capture cards for other console games anyways.
