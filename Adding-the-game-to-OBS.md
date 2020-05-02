@@ -1,6 +1,6 @@
 You may wonder: "Do I really need to read this page?"
 
-The answer is: **YES**, because it's most likely that you will find something you didn't know about. Streaming a game like rivals has it's own advantages and again and again I see even professional streams not using them. Also this little guide will also help you if you don't have that much experience with OBS.
+The answer is: **YES**, because it's most likely that you'll find something you didn't know about. Streaming a game like rivals has it's own advantages and again and again I see even professional streams not using them. Also this little guide will also help you if you don't have that much experience with OBS.
 
 
 ***
