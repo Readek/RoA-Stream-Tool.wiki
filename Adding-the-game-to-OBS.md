@@ -45,7 +45,7 @@ Wait, whats that? This is a technology that allows to send the game from one com
   * Since we'll be seeing a obs source, if the game crashes or alt-tabs, the stream will just get a screen freeze or a black screen.
   * Can easily get the feed from multiple PCs at once.
 * Disadvantages
-  * You need to meet the conditions: Both computers need to have a LAN cable plugged, on the same network, at 1Gbps (which should be the default but hey some infrastructures are still old).
+  * You need to meet the conditions: Both computers need to have an ethernet cable plugged, on the same network, at 1Gbps (which should be the default but hey some infrastructures are still old).
   * Meeting the conditions will heavily depend on the venue.
   * OBS needs to be running on the game pc, if it's a really bad one, it may experience slowdowns.
   * New technology, people don't have as much experience with it, issues may happen.
