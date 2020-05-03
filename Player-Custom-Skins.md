@@ -38,7 +38,7 @@ Go to `Select` -> `Color Range`, set fuzzines to 0 and select the color you want
 
 ![](https://cdn.discordapp.com/attachments/574303886869790730/706162346049142854/unknown.png)
 
-Now that we have what we need selected, press `B` (brush tool), alt-click the color you need on the custom color image and pait the new image with that color.
+Now that we have what we need selected, press `B` (brush tool), alt-click the color you need on the custom color image and paint the new image with that color.
 
 ![](https://cdn.discordapp.com/attachments/574303886869790730/706164092666249286/unknown.png)
 
