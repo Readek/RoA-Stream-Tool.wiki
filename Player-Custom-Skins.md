@@ -34,24 +34,26 @@ Open the character you need on photoshop, and take a screencap of the custom ski
 
 ![](https://cdn.discordapp.com/attachments/574303886869790730/706162077042999326/unknown.png)
 
-Go to Select -> Color Range, set fuzzines to 0 and select the color you want to change.
+Go to `Select` -> `Color Range`, set fuzzines to 0 and select the color you want to change.
 
 ![](https://cdn.discordapp.com/attachments/574303886869790730/706162346049142854/unknown.png)
 
-Now that we have what we need selected, press B (brush tool), alt-click the color you need on the custom color image and pait the new image with that color.
+Now that we have what we need selected, press `B` (brush tool), alt-click the color you need on the custom color image and pait the new image with that color.
 
 ![](https://cdn.discordapp.com/attachments/574303886869790730/706164092666249286/unknown.png)
 
-Now... repeat the process until you finish! It shoudn't take long.
+Now... repeat the process until you finish! Then, save the image as png.
 
 ---
 
-Now that we have the png, we need to do some last things. First, name the png like the player name this skin will belong to, and drop it on *Resources/Characters/"the character you need"*. For example:
+Now that we have the png, we need to do some last things. First, name the png like the player name this skin will belong to, and drop it on `Resources/Characters/*the character you need*`. For example:
 
 ![](https://cdn.discordapp.com/attachments/574303886869790730/706166712768397332/unknown.png)
 
-And for it to appear on the interface, we need to go to the *Resources/Texts/Interface Lists/Player Skins* folder and edit the character we need:
+And for it to appear on the interface, we need to go to the `Resources/Texts/Interface Lists/Player Skins` folder and edit the character text file, adding a new line with the name of the player:
 
 ![](https://cdn.discordapp.com/attachments/574303886869790730/706167358351212645/unknown.png)
 
 Now, it will appear whenever we type the player name on the interface while having the character selected.
+
+*(Thanks Frikinin for the GIMP tutorial!)*
