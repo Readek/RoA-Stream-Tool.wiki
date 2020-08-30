@@ -2,7 +2,11 @@ Welcome to the RoA-Stream-Control wiki! **Use the sidebar to learn about what yo
 
 ---
 
-Since I didn't find anywhere else to say it, I'll say it here. The interface will update basic text files (players, round, tournament, casters) that you can use outside the html pages provided, so you can add them to other scenes you already have without having to mess with the code. They can be found on the `Resources/Texts/Simple Texts` folder.
+Since I didn't find anywhere else to say it, I'll say it here. The interface will update basic text files (players, round, tournament, casters) that you can use outside the html pages provided, so you can add them to other scenes you already have without having to mess with the code. They can be found on the `Resources/Texts/Simple Texts/` folder.
+
+---
+
+If you wanna grab the interface source and work with it, you'll have to use Electron. Sadly, That's out of the scope of this wiki, so you'll have to search how that works yourself! Don't worry, it isn't hard to set up, and it's crossplatform.
 
 ---
 
