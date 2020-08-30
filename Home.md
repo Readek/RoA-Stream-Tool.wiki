@@ -1,4 +1,4 @@
-Welcome to the RoA-Stream-Control wiki! **Use the sidebar to learn about what you need**.
+Welcome to the RoA-Stream-Tool wiki! **Use the sidebar to learn about what you need**.
 
 ---
 
