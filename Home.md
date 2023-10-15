@@ -12,4 +12,4 @@ Do you need some RoA assets for your streams? You will find everything you need 
 
 ---
 
-Need some extra help with something? Join the [ST Discord server](https://discord.gg/EX22CTBNrM), or contact me directly on [Twitter](https://twitter.com/Readeku) or on Discord (Readek#5869).
+Need some extra help with something? Join the [ST Discord server](https://discord.gg/EX22CTBNrM), or contact me directly on [Mastodon](https://mstdn.social/deck/@Readek)!
